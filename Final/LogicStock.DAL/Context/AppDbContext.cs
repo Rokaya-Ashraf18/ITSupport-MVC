@@ -6,23 +6,23 @@ using Microsoft.EntityFrameworkCore;
 
 namespace LogicStock.DAL.Context
 {
-    public class DbContext : IdentityDbContext<IdentityUser>
+    public class AppDbContext : IdentityDbContext<IdentityUser>
     {
-        public DbContext(DbContextOptions<DbContext> options)
+        public AppDbContext(DbContextOptions<DbContext> options)
              : base(options)
         {
         }
 
-        public DbSet<Warehouse> Warehouses => Set<Warehouse>();
-        public DbSet<Supplier> Suppliers => Set<Supplier>();
-        public DbSet<Category> Categories => Set<Category>();
-        public DbSet<Product> Products => Set<Product>();
-        public DbSet<StockLevel> StockLevels => Set<StockLevel>();
-        public DbSet<StockMovement> StockMovements => Set<StockMovement>();
-        public DbSet<StockTransfer> StockTransfers => Set<StockTransfer>();
-        public DbSet<StockTransferItem> StockTransferItems => Set<StockTransferItem>();
-        public DbSet<StockCount> StockCounts => Set<StockCount>();
-        public DbSet<StockCountItem> StockCountItems => Set<StockCountItem>();
+        public DbSet<Warehouse> Warehouses ;
+        public DbSet<Supplier> Suppliers ;
+        public DbSet<Category> Categories;
+        public DbSet<Product> Products ;
+        public DbSet<StockLevel> StockLevels ;
+        public DbSet<StockMovement> StockMovements ;
+        public DbSet<StockTransfer> StockTransfers;
+        public DbSet<StockTransferItem> StockTransferItems;
+        public DbSet<StockCount> StockCounts ;
+        public DbSet<StockCountItem> StockCountItems;
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

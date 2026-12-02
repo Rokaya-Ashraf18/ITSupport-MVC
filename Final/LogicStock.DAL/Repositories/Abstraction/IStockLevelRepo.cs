@@ -1,10 +1,14 @@
-﻿using System;
+﻿using LogicStock.DAL.Entities;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
 namespace LogicStock.DAL.Repositories.Abstraction
 {
-    internal interface Interface1
+    public interface IStockLevelRepo
     {
+        Task<StockLevel> GetStockLevelByWharehouseAndProduct(int wharehouseId, int productId);
+        //Task<bool> AddNewStockLevel(StockLevel stockLevel);
+        //Task<bool> UpdateStockLevel(StockLevel stockLevel);
     }
 }

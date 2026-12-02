@@ -1,16 +1,17 @@
-﻿using LogicStock.BLL.Interfaces;
+﻿using LogicStock.DAL.Context;
+using LogicStock.DAL.Repositories.Abstraction;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace LogicStock.DAL.Repositories
+namespace LogicStock.DAL.Repositories.Implementation
 {
     public class Repository<T> : IRepository<T> where T : class
     {
-        public DbContext _context;
+        public AppDbContext _context;
 
-        public Repository(DbContext context)
+        public Repository(AppDbContext context)
         {
             this._context = context;
         }

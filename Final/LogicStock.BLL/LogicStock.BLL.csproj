@@ -7,9 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="DTOs\" />
     <Folder Include="Mapping\" />
-    <Folder Include="Services\" />
+  </ItemGroup>
+ <ItemGroup>
+    <ProjectReference Include="..\LogicStock.BLL\LogicStock.BLL.csproj" />
+  </ItemGroup>	<ItemGroup>
+		<ProjectReference Include="..\LogicStock.BLL\LogicStock.BLL.csproj" />
+	DALDAL
+    <ProjectReference Include="..\LogicStock.DAL\LogicStock.DAL.csproj" />
   </ItemGroup>
 
 </Project>
