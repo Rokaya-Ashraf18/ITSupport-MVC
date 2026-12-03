@@ -8,6 +8,6 @@ namespace LogicStock.BLL.Services.Abstraction
     public  interface IOutBoundService
     {
         Task<List<string>> ValidateAsync(InBoundDTO dto);
-        Task<bool> ReceiveStockAsync(InBoundDTO inbound);
+        Task<bool> IssueStockAsync(InBoundDTO inbound);
     }
 }

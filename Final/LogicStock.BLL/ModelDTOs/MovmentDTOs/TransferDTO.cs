@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace LogicStock.BLL.ModelVM.MovmentDTOs
+namespace LogicStock.BLL.ModelDTOs.MovmentDTOs
 {
-    internal class OutBoundDTO
+    internal class TranseferDTO
     {
     }
 }

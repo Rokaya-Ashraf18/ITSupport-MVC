@@ -10,7 +10,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 namespace LogicStock.DAL.Migrations
 {
-    [DbContext(typeof(LogicStock.DAL.Context.DbContext))]
+    [DbContext(typeof(LogicStock.DAL.Context.AppDbContext))]
     partial class ContextModelSnapshot : ModelSnapshot
     {
         protected override void BuildModel(ModelBuilder modelBuilder)

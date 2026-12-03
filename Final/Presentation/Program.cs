@@ -1,5 +1,8 @@
 
+using LogicStock.BLL.Services.Implementation;
 using LogicStock.DAL.Context;
+using LogicStock.DAL.Repositories.Abstraction;
+using LogicStock.DAL.Repositories.Implementation;
 using Microsoft.EntityFrameworkCore;
 namespace Presentation
 {
@@ -9,11 +12,15 @@ namespace Presentation
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            builder.Services.AddDbContext<LogicStock.DAL.Context.DbContext>(options =>
+            builder.Services.AddDbContext<LogicStock.DAL.Context.AppDbContext>(options =>
                 options.UseSqlServer(
                     builder.Configuration.GetConnectionString("DefaultConnection")
                        )
               );
+
+            builder.Services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
+            builder.Services.AddScoped<IStockLevelRepo, StockLevelRepo>();
+            builder.Services.AddScoped<InBoundService,>
 
 
             // Add services to the container.

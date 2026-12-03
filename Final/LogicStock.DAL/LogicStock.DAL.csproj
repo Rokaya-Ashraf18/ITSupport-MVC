@@ -17,8 +17,4 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-  </ItemGroup>
-
- <ItemGroup>
-    <ProjectReference Include="..\LogicStock.BLL\LogicStock.BLL.csproj" />
   </ItemGroup></Project>

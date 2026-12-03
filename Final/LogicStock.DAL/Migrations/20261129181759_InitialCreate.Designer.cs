@@ -11,7 +11,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 namespace LogicStock.DAL.Migrations
 {
-    [DbContext(typeof(LogicStock.DAL.Context.DbContext))]
+    [DbContext(typeof(LogicStock.DAL.Context.AppDbContext))]
     [Migration("20261129181759_InitialCreate")]
     partial class InitialCreate
     {
