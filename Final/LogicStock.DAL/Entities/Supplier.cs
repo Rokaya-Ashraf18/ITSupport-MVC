@@ -13,10 +13,10 @@ namespace LogicStock.DAL.Entities
         public string Address { get; set; } = null!;
         public bool IsActive { get; set; }
 
-        public ICollection<Product> Products { get; set; }
-            = new List<Product>();
+        public ICollection<Product>? Products { get; set; }
+            
 
-        public ICollection<StockMovement> StockMovements { get; set; }
-            = new List<StockMovement>();
+        public ICollection<StockMovement> ?StockMovements { get; set; }
+           
     }
 }

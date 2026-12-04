@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace LogicStock.BLL.Interfaces
+namespace LogicStock.DAL.Repositories.Abstraction
 {
     public interface IRepository<T>
     {

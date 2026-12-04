@@ -25,16 +25,16 @@ namespace LogicStock.DAL.Entities
         public Category Category { get; set; } = null!;
         public Supplier Supplier { get; set; } = null!;
 
-        public ICollection<StockLevel> StockLevels { get; set; }
-            = new List<StockLevel>();
+        public ICollection<StockLevel>? StockLevels { get; set; }
+            
 
-        public ICollection<StockMovement> StockMovements { get; set; }
-            = new List<StockMovement>();
+        public ICollection<StockMovement> ?StockMovements { get; set; }
+         
 
-        public ICollection<StockTransferItem> StockTransferItems { get; set; }
-            = new List<StockTransferItem>();
+        public ICollection<StockTransferItem>? StockTransferItems { get; set; }
+          
 
-        public ICollection<StockCountItem> StockCountItems { get; set; }
-            = new List<StockCountItem>();
+        public ICollection<StockCountItem> ?StockCountItems { get; set; }
+           
     }
 }
